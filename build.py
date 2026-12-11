@@ -92,7 +92,7 @@ HOME = '''
   <p class="eyebrow">Physical oceanography · Coastal science · Machine Learning</p>
   <h1>Hi, I’m Reza Badpa.</h1>
   <p>I am a Ph.D. candidate in Physical Oceanography at <a href="https://www.stonybrook.edu/">Stony Brook University</a>’s <a href="https://www.stonybrook.edu/somas/">School of Marine, Atmospheric and Sustainability Sciences</a> in Stony Brook, NY.</p>
-  <p>My research asks how the physics of coastal waters—circulation, stratification, and mixing—controls dissolved oxygen in estuaries, and how that understanding can make oxygen predictions more reliable. I combine three-dimensional hydrodynamic models, long-term observations, and machine learning built around the physics of the system.</p>
+  <p>My research asks how the physics of coastal waters - circulation, stratification, and mixing - controls dissolved oxygen in estuaries, and how that understanding can make oxygen predictions more reliable. I combine three-dimensional hydrodynamic models, long-term observations, and machine learning built around the physics of the system.</p>
   <p>Much of my work focuses on Long Island Sound. Using a multidecadal hindcast, I study how stratification, measured by the potential energy anomaly (PEA), and vertical shear evolve together from day to day, and which processes, such as wind, advection, and surface heat fluxes, change stratification. A physics-guided autoencoder helps identify recurring physical states of the water column and the transitions between them. I am also developing a three-dimensional masked transformer that reconstructs dissolved oxygen fields from sparse, incomplete observations.</p>
   <p>Related work identifies the physical and biogeochemical drivers of bottom-water oxygen, forecasts the onset and recovery of hypoxia, and compares how often low-oxygen conditions recur across U.S. coastal ecosystems.</p>
   <p>Feel free to shoot me an email at <a href="mailto:reza.badpa@stonybrook.edu">reza.badpa@stonybrook.edu</a>.</p>
@@ -130,7 +130,7 @@ CV = '''
 <dl class="skills"><dt>Programming</dt><dd>Python, MATLAB, Linux, MPI parallel computing</dd><dt>Ocean and coastal models</dt><dd>Delft3D-FM, ROMS, SWAN</dd><dt>Machine learning</dt><dd>Tree-based models, convolutional neural networks, transformers, autoencoders</dd><dt>Data and workflows</dt><dd>Large geospatial datasets, automated analysis, remote computing, conda, pip, Jupyter, Spyder</dd></dl>
 </section>
 <section aria-labelledby="honors"><h2 id="honors">Honors and funding</h2>
-<ul class="plain-list"><li>Graduate fellow, New York Sea Grant project R/CMB-52 (PI: Prof. Kamazima Lwiza), Stony Brook University.</li><li>Registration award, Physics of Estuaries and Coastal Seas (PECS), 2026.</li><li>First-rank award, M.Sc., University of Tehran.</li><li>Tuition scholarships for B.Sc. and M.Sc. studies, awarded through Iran’s national university entrance exam.</li></ul>
+<ul class="plain-list"><li>Graduate fellow, New York Sea Grant project R/CMB-52 (PI: Prof. Kamazima Lwiza), Stony Brook University.</li><li>Registration award, Physics of Estuaries and Coastal Seas (PECS), 2026.</li><li>First-rank award, M.Sc., University of Tehran.</li></ul>
 </section>
 <section aria-labelledby="service"><h2 id="service">Service</h2>
 <ul class="plain-list"><li>Manuscript reviewer, <em>Ecological Indicators</em> (Elsevier), 2026.</li><li>Ad hoc proposal reviewer, Rhode Island Sea Grant (three research proposals), 2025.</li></ul>
