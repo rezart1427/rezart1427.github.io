@@ -122,7 +122,7 @@ CV = '''
 ''' + record('July 2024', 'R/V Connecticut · Mid-Atlantic Bight', '<p>Three-day cruise deploying moorings and water-column profilers.</p>') + record('October 2023', 'R/V Connecticut · MABIWs', '<p>Recovery of moorings and instrumentation across the Mid-Atlantic Bight shelf.</p>') + record('July 2023', 'R/V Connecticut · MABIWs', '<p>Four-day cruise deploying T-string moorings, bottom landers, and profilers, and supporting adaptive internal-wave surveys.</p>') + record('November 2019', 'Musa Bay · Persian Gulf', '<p>Two-day survey conducting CTD profiles of temperature, salinity, and pressure.</p>') + '''</ul></section>
 <section aria-labelledby="teaching"><h2 id="teaching">Teaching and mentoring</h2>
 <h3 class="subheading">Teaching assistant</h3>
-<ul class="plain-list"><li><strong>Physics (PHY 119)</strong>, Stony Brook University, Spring 2023 and Spring 2024.</li><li><strong>Marine Environmental Modeling</strong>, University of Tehran, Spring 2019.</li><li><strong>Numerical Computations</strong>, Shahrood University of Technology, Spring 2010.</li></ul>
+<ul class="plain-list"><li><strong>Physics (PHY 119)</strong>, Stony Brook University, Spring 2023 and Spring 2024.</li><li><strong>Marine Environmental Modeling</strong>, University of Tehran, Spring 2019.</li></ul>
 <h3 class="subheading">Research mentoring</h3>
 <p>Mentored undergraduate and graduate research on AI classification of hypoxia drivers, dissolved oxygen prediction using satellite and ship-survey data, CNN and RNN forecasting, and metal flocculation during estuarine mixing. Student projects have been presented through URECA and EarthBUS, with the flocculation research published as a journal article.</p>
 </section>
